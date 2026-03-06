@@ -1,0 +1,10 @@
+os
+subprocess
+sys
+pandas
+requests
+sqlalchemy 
+pymysql
+streamlit
+python-dotenv
+

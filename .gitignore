@@ -3,5 +3,4 @@ __pycache__/
 .venv/
 visualize.py
 transform-test.py
-*.txt
 st-test/
