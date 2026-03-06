@@ -6,5 +6,6 @@ requests
 sqlalchemy 
 pymysql
 streamlit
+plotly.express
 python-dotenv
 
